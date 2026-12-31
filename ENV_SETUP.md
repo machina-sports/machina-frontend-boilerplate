@@ -7,7 +7,7 @@ Crie um arquivo `.env.local` na raiz do projeto com as seguintes variáveis:
 ```bash
 # Machina API Configuration (Server-side only)
 MACHINA_API_URL=https://api-staging.machina.gg
-MACHINA_API_KEY=KCPN6Y5mBL33QBjBQ7C9DWi2NfLyXjoedS6DXa44Z_VQbL3Sb5El7UgT9EvtVGeo3WVXCDsckPLXeLwOTbkOiQ
+MACHINA_API_KEY=your-machina-api-key
 ```
 
 ## Para Produção
@@ -21,7 +21,7 @@ MACHINA_API_KEY=your_production_api_key_here
 ## Notas Importantes
 
 1. **Segurança**: As variáveis sem `NEXT_PUBLIC_` são apenas server-side e não são expostas ao cliente
-2. **API Key**: A API Key fornecida é para staging. Para produção, use uma key de produção
+2. **API Key**: Use a sua própria key, uma para cada ambiente, e nunca a coloque no repositório
 3. **Autenticação**: Este app usa `X-Api-Token` header para autenticação (não Authorization Bearer)
 4. **Headers**: A Machina API espera `X-Api-Token` (não `Authorization: Bearer`)
 
