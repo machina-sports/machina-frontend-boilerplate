@@ -9,7 +9,7 @@ async function testGeminiAPI() {
   console.log('🔍 Testing Gemini API Key...\n');
 
   // Get API key from environment or command line
-  const apiKey = process.env.GEMINI_API_KEY || 'AIzaSyBxHbwpwZw5GyucERRyQ6v6q86A0tSyadA';
+  const apiKey = process.env.GEMINI_API_KEY;
 
   if (!apiKey) {
     console.error('❌ No API key provided');

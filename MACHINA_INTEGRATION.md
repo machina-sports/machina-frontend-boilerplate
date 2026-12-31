@@ -112,10 +112,9 @@ Crie `.env.local`:
 
 ```bash
 MACHINA_API_URL=https://api-staging.machina.gg
-MACHINA_API_KEY=KCPN6Y5mBL33QBjBQ7C9DWi2NfLyXjoedS6DXa44Z_VQbL3Sb5El7UgT9EvtVGeo3WVXCDsckPLXeLwOTbkOiQ
+MACHINA_API_KEY=your-machina-api-key
 
 NEXT_PUBLIC_MACHINA_API_URL=https://api-staging.machina.gg
-NEXT_PUBLIC_MACHINA_API_KEY=KCPN6Y5mBL33QBjBQ7C9DWi2NfLyXjoedS6DXa44Z_VQbL3Sb5El7UgT9EvtVGeo3WVXCDsckPLXeLwOTbkOiQ
 ```
 
 ### 2. Buscar Agents
